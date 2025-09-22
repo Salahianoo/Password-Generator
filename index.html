@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Password Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="title">Password Generator</h1>
+
+    <section class="card">
+      <form id="generatorForm" class="controls" autocomplete="off">
+        <div class="field">
+          <label for="letters">Letters</label>
+          <input type="number" id="letters" min="0" max="128" value="6" />
+        </div>
+
+        <div class="field">
+          <label for="digits">Digits</label>
+          <input type="number" id="digits" min="0" max="128" value="2" />
+        </div>
+
+        <div class="field">
+          <label for="symbols">Symbols</label>
+          <input type="number" id="symbols" min="0" max="128" value="2" />
+        </div>
+
+        <div class="buttons">
+          <button type="submit" id="generateBtn" class="btn primary">Generate</button>
+          <button type="button" id="copyBtn" class="btn">Copy</button>
+        </div>
+      </form>
+
+      <div class="output">
+        <input id="passwordOutput" class="password" type="password" readonly placeholder="Your password will appear here…" />
+        <button type="button" id="revealBtn" class="icon-btn" aria-label="Show/Hide password">👁</button>
+      </div>
+
+      <div class="meter" aria-label="Password strength">
+        <span id="strengthBar"></span>
+      </div>
+
+      <p id="message" class="hint">Tip: increase length and include all sets (letters, digits, symbols) for a stronger password.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
